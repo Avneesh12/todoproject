@@ -1,0 +1,89 @@
+<!-- templates/error.html -->
+{% extends 'base.html' %}
+
+{% block title %}Error - To-Do Manager{% endblock %}
+
+{% block extra_css %}
+<style>
+    .error-container {
+        text-align: center;
+        padding: 60px 20px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .error-icon {
+        font-size: 5em;
+        margin-bottom: 20px;
+    }
+    
+    .error-title {
+        font-size: 2em;
+        color: #dc3545;
+        margin-bottom: 15px;
+    }
+    
+    .error-message {
+        font-size: 1.2em;
+        color: #6c757d;
+        margin-bottom: 30px;
+        line-height: 1.6;
+    }
+    
+    .error-actions {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .btn {
+        padding: 12px 30px;
+        border: none;
+        border-radius: 8px;
+        font-size: 1em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: inline-block;
+    }
+    
+    .btn-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+    
+    .btn-secondary {
+        background: #6c757d;
+        color: white;
+    }
+    
+    .btn-secondary:hover {
+        background: #5a6268;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="error-container">
+    <div class="error-icon">⚠️</div>
+    <h2 class="error-title">Oops! Something went wrong</h2>
+    <p class="error-message">
+        {{ error_message|default:"An unexpected error occurred. Please try again." }}
+    </p>
+    <div class="error-actions">
+        <a href="{% url 'task_list' %}" class="btn btn-primary">
+            🏠 Go to Task List
+        </a>
+        <a href="javascript:history.back()" class="btn btn-secondary">
+            ← Go Back
+        </a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,176 @@
+INFO 2025-12-26 08:44:14,590 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:44:22,624 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:44:44,843 database Task created successfully with ID: 1
+INFO 2025-12-26 08:44:44,843 views Task 1 created via web form
+INFO 2025-12-26 08:44:44,848 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:44:47,448 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:44:48,132 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:44:49,849 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:45:14,232 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:45:21,728 database Task 1 deleted successfully
+INFO 2025-12-26 08:45:21,728 views Task 1 deleted via API
+INFO 2025-12-26 08:45:21,736 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:45:26,570 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:49:59,287 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:01,243 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:01,950 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:19,981 database Task created successfully with ID: 2
+INFO 2025-12-26 08:50:19,982 views Task 2 created via web form
+INFO 2025-12-26 08:50:19,989 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:50:26,282 database Task 2 updated successfully
+INFO 2025-12-26 08:50:26,282 views Task 2 updated via web form
+INFO 2025-12-26 08:50:26,288 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:50:30,244 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:31,635 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:50:32,622 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:33,843 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:50:34,862 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:50:35,915 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:16,611 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:40,504 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:41,687 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:51:42,422 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:43,560 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:51:44,458 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:45,546 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:51:50,259 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:51:51,274 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:53,138 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:51:57,250 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:51:58,316 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:52:04,162 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:52:13,232 database Task 2 updated successfully
+INFO 2025-12-26 08:52:13,233 views Task 2 updated via web form
+INFO 2025-12-26 08:52:13,237 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:52:17,045 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:52:17,926 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:52:18,546 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:52:22,213 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:52:23,118 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:52:33,789 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:57:51,418 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:57:53,436 views Viewing task 2 details
+ERROR 2025-12-26 08:57:53,439 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 08:57:57,589 database Task 2 deleted successfully
+INFO 2025-12-26 08:57:57,589 views Task 2 deleted via API
+INFO 2025-12-26 08:57:57,596 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:58:08,601 database Task created successfully with ID: 3
+INFO 2025-12-26 08:58:08,602 views Task 3 created via web form
+INFO 2025-12-26 08:58:08,606 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:58:44,354 views Viewing task 3 details
+ERROR 2025-12-26 08:58:44,356 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 08:58:49,442 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:58:52,509 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:58:55,380 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:58:56,347 views Rendered task list with 0 tasks
+INFO 2025-12-26 08:58:57,391 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:58:59,574 views Viewing task 3 details
+ERROR 2025-12-26 08:58:59,576 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 08:59:01,977 views Rendered task list with 1 tasks
+INFO 2025-12-26 08:59:08,961 views Viewing task 3 details
+ERROR 2025-12-26 08:59:08,964 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:00:13,095 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:00:19,466 database Task 3 updated successfully
+INFO 2025-12-26 09:00:19,466 views Task 3 updated via web form
+INFO 2025-12-26 09:00:19,471 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:00:25,690 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:00:27,739 views Viewing task 3 details
+ERROR 2025-12-26 09:00:27,741 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:00:31,510 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:00:41,974 views Viewing task 3 details
+ERROR 2025-12-26 09:00:41,976 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:03:31,475 views Viewing task 3 details
+ERROR 2025-12-26 09:03:31,478 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:03:33,252 views Viewing task 3 details
+ERROR 2025-12-26 09:03:33,255 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:03:35,344 views Viewing task 3 details
+ERROR 2025-12-26 09:03:35,347 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:03:52,869 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:03:53,865 views Viewing task 3 details
+ERROR 2025-12-26 09:03:53,868 views Error loading task detail page: Invalid filter: 'replace'
+INFO 2025-12-26 09:03:55,075 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:04:28,100 views Viewing task 3 details
+INFO 2025-12-26 09:06:57,864 views Viewing task 3 details
+INFO 2025-12-26 09:07:10,066 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:07:15,549 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:07:17,212 views Viewing task 3 details
+INFO 2025-12-26 09:07:28,423 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:07:34,406 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:07:35,110 views Rendered task list with 0 tasks
+INFO 2025-12-26 09:07:35,660 views Rendered task list with 0 tasks
+INFO 2025-12-26 09:07:36,394 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:19:14,165 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:20:27,044 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:20:54,347 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:22:15,697 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:22:50,846 views Rendered task list with 0 tasks
+INFO 2025-12-26 09:22:54,627 views Rendered task list with 0 tasks
+INFO 2025-12-26 09:22:55,937 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:22:57,073 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:25:51,951 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:51,951 views Task created via API: 1
+WARNING 2025-12-26 09:25:51,955 views Task creation failed: title is required
+ERROR 2025-12-26 09:25:51,963 views Invalid JSON in request body
+INFO 2025-12-26 09:25:51,967 views Retrieved 0 tasks via API
+INFO 2025-12-26 09:25:51,970 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:51,970 database Task created successfully with ID: 2
+INFO 2025-12-26 09:25:51,971 views Retrieved 2 tasks via API
+INFO 2025-12-26 09:25:51,974 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:51,975 database Task created successfully with ID: 2
+INFO 2025-12-26 09:25:51,975 database Task created successfully with ID: 3
+INFO 2025-12-26 09:25:51,976 views Retrieved 2 tasks via API
+INFO 2025-12-26 09:25:51,984 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:51,985 views Retrieved task 1 via API
+WARNING 2025-12-26 09:25:51,988 views Task 99999 not found
+INFO 2025-12-26 09:25:51,992 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:51,993 database Task 1 updated successfully
+INFO 2025-12-26 09:25:51,994 views Task 1 updated via API
+WARNING 2025-12-26 09:25:52,022 database Task 99999 not found for update
+INFO 2025-12-26 09:25:52,045 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:52,049 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:52,051 database Task 1 updated successfully
+INFO 2025-12-26 09:25:52,051 views Task 1 updated via API
+INFO 2025-12-26 09:25:52,056 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:52,059 database Task 1 deleted successfully
+INFO 2025-12-26 09:25:52,060 views Task 1 deleted via API
+WARNING 2025-12-26 09:25:52,063 database Task 99999 not found for deletion
+INFO 2025-12-26 09:25:52,066 database Task created successfully with ID: 1
+INFO 2025-12-26 09:25:52,067 database Task created successfully with ID: 2
+INFO 2025-12-26 09:25:52,067 database Task created successfully with ID: 3
+INFO 2025-12-26 09:29:07,548 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,548 views Task created via API: 1
+WARNING 2025-12-26 09:29:07,552 views Task creation failed: title is required
+ERROR 2025-12-26 09:29:07,558 views Invalid JSON in request body
+INFO 2025-12-26 09:29:07,562 views Retrieved 0 tasks via API
+INFO 2025-12-26 09:29:07,565 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,565 database Task created successfully with ID: 2
+INFO 2025-12-26 09:29:07,565 views Retrieved 2 tasks via API
+INFO 2025-12-26 09:29:07,568 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,568 database Task created successfully with ID: 2
+INFO 2025-12-26 09:29:07,568 database Task created successfully with ID: 3
+INFO 2025-12-26 09:29:07,569 views Retrieved 2 tasks via API
+INFO 2025-12-26 09:29:07,575 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,577 views Retrieved task 1 via API
+WARNING 2025-12-26 09:29:07,580 views Task 99999 not found
+INFO 2025-12-26 09:29:07,583 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,585 database Task 1 updated successfully
+INFO 2025-12-26 09:29:07,585 views Task 1 updated via API
+WARNING 2025-12-26 09:29:07,588 database Task 99999 not found for update
+INFO 2025-12-26 09:29:07,593 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,596 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,597 database Task 1 updated successfully
+INFO 2025-12-26 09:29:07,597 views Task 1 updated via API
+INFO 2025-12-26 09:29:07,600 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,601 database Task 1 deleted successfully
+INFO 2025-12-26 09:29:07,602 views Task 1 deleted via API
+WARNING 2025-12-26 09:29:07,605 database Task 99999 not found for deletion
+INFO 2025-12-26 09:29:07,608 database Task created successfully with ID: 1
+INFO 2025-12-26 09:29:07,608 database Task created successfully with ID: 2
+INFO 2025-12-26 09:29:07,609 database Task created successfully with ID: 3
+INFO 2025-12-26 09:29:26,949 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:30:22,169 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:30:23,756 views Viewing task 3 details
+INFO 2025-12-26 09:31:20,897 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:31:26,789 views Rendered task list with 1 tasks
+INFO 2025-12-26 09:31:29,845 views Viewing task 3 details
+INFO 2025-12-26 09:31:57,236 views Rendered task list with 1 tasks

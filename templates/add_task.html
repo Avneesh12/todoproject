@@ -1,0 +1,209 @@
+<!-- templates/add_task.html -->
+{% extends 'base.html' %}
+
+{% block title %}Add Task - To-Do Manager{% endblock %}
+
+{% block extra_css %}
+<style>
+    .form-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #f8f9fa;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+    
+    .form-title {
+        font-size: 2em;
+        margin-bottom: 10px;
+        color: #2c3e50;
+        text-align: center;
+    }
+    
+    .form-subtitle {
+        text-align: center;
+        color: #6c757d;
+        margin-bottom: 30px;
+    }
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    .form-label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #495057;
+        font-size: 1.05em;
+    }
+    
+    .form-label .required {
+        color: #dc3545;
+    }
+    
+    .form-input, .form-textarea, .form-select {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #dee2e6;
+        border-radius: 8px;
+        font-size: 1em;
+        transition: all 0.3s;
+        font-family: inherit;
+    }
+    
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+    
+    .form-textarea {
+        resize: vertical;
+        min-height: 120px;
+    }
+    
+    .form-help {
+        font-size: 0.9em;
+        color: #6c757d;
+        margin-top: 5px;
+    }
+    
+    .form-actions {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+    }
+    
+    .btn {
+        padding: 12px 30px;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.05em;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+        flex: 1;
+    }
+    
+    .btn-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+    
+    .btn-secondary {
+        background: #6c757d;
+        color: white;
+    }
+    
+    .btn-secondary:hover {
+        background: #5a6268;
+    }
+    
+    .alert {
+        padding: 15px 20px;
+        border-radius: 8px;
+        margin-bottom: 25px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .alert-error {
+        background: #fee;
+        color: #c33;
+        border: 2px solid #fcc;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="form-container">
+    <h2 class="form-title">➕ Add New Task</h2>
+    <p class="form-subtitle">Fill in the details to create a new task</p>
+    
+    {% if error %}
+    <div class="alert alert-error">
+        <span>⚠️</span>
+        <span>{{ error }}</span>
+    </div>
+    {% endif %}
+    
+    <form method="POST" action="{% url 'add_task' %}">
+        {% csrf_token %}
+        
+        <div class="form-group">
+            <label class="form-label" for="title">
+                Task Title <span class="required">*</span>
+            </label>
+            <input 
+                type="text" 
+                id="title" 
+                name="title" 
+                class="form-input" 
+                placeholder="Enter task title"
+                required
+                maxlength="200"
+            >
+            <div class="form-help">What needs to be done?</div>
+        </div>
+        
+        <div class="form-group">
+            <label class="form-label" for="description">
+                Description
+            </label>
+            <textarea 
+                id="description" 
+                name="description" 
+                class="form-textarea" 
+                placeholder="Add more details about this task (optional)"
+            ></textarea>
+            <div class="form-help">Provide additional context or notes</div>
+        </div>
+        
+        <div class="form-group">
+            <label class="form-label" for="due_date">
+                Due Date
+            </label>
+            <input 
+                type="date" 
+                id="due_date" 
+                name="due_date" 
+                class="form-input"
+            >
+            <div class="form-help">When should this task be completed?</div>
+        </div>
+        
+        <div class="form-group">
+            <label class="form-label" for="status">
+                Status <span class="required">*</span>
+            </label>
+            <select id="status" name="status" class="form-select" required>
+                <option value="pending" selected>Pending</option>
+                <option value="in_progress">In Progress</option>
+                <option value="completed">Completed</option>
+            </select>
+            <div class="form-help">Current status of the task</div>
+        </div>
+        
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+                ✅ Create Task
+            </button>
+            <a href="{% url 'task_list' %}" class="btn btn-secondary">
+                ❌ Cancel
+            </a>
+        </div>
+    </form>
+</div>
+{% endblock %}
