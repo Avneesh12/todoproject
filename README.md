@@ -561,6 +561,6 @@ For issues, questions, or contributions, please open an issue on the GitHub repo
 
 ---
 
-**Author**: Your Name  
+**Author**: Avneesh Kumar  
 **Date**: December 2024  
 **Version**: 1.0.0
